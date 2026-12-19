@@ -1,6 +1,6 @@
 ### Hi, I'm Subham Aggarwal
 
-B.Tech CSE undergraduate at **IIIT Kalyani (Class of 2028)** focused on **Backend Systems, Distributed Architecture, and Applied AI**. Seeking **Summer 2027 SWE / Backend / AI Engineering Internships**.
+B.Tech CSE undergraduate at **IIIT Kalyani (Class of 2028)** focused on **Backend Systems, Distributed Architecture, and Applied AI**.
 
 ---
 
