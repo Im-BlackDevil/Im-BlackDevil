@@ -1,24 +1,33 @@
-<h1 align="center">Hi 👋, I'm Subham Aggarwal</h1>
-<h3 align="center">🚀 Passionate Developer | Telegram Bot Builder | Open Source Contributor | Learning AI & Web Technologies</h3>
+### Hi, I'm Subham Aggarwal
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ryoku" alt="ryoku" /></a> </p>
+B.Tech CSE undergraduate at **IIIT Kalyani (Class of 2028)** focused on **Backend Systems, Distributed Architecture, and Applied AI**. Seeking **Summer 2027 SWE / Backend / AI Engineering Internships**.
 
-- 🌱 I’m currently learning **Gen AI, Neural Networks, Deep Learning like things and other similar stuffs.**
+---
 
-- 📫 How to reach me **email: agarwalsubham18072004@gmail.com**
+#### Featured Projects
 
-- ⚡ Fun fact **I can make bugs disappear by simply restarting my PC. Magic? Nope, just experience. 😄**
+- **[Secure Code Execution Judge & RAG Candidate Matcher](https://github.com/Im-BlackDevil/Secure-code-judge-with-RAG-based-candidate-matching)**  
+  Asynchronous TypeScript (`BullMQ` / `Redis`) code-execution engine running untrusted Python inside hardened `Docker` sandboxes (`128 MB RAM`, `50 PIDs`, no network, read-only FS). Horizontal scaling (`1 -> 4` workers) cut p95 verdict latency from **27.9s to 8.9s** under 50 concurrent submissions; paired with `PostgreSQL` / `pgvector` RAG candidate matching and corroboration re-scoring.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
-[![An image of @imblackdevil's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/imblackdevil)](https://holopin.io/@imblackdevil)
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+- **[Decentralized Multi-Agent Traffic Control Simulator](YOUR_TRAFFIC_REPO_URL)**  
+  Real-time `FastAPI` + `WebSockets` feedback loop decoupling a 60 FPS 3×3 intersection simulator from 4 Hz multi-agent decisions. Combines Max-Pressure scheduling, Dijkstra perimeter rerouting, and 18-state tabular Q-learning to cut simulated vehicle delay by **70%** (`48.2s -> 14.2s`) and eliminate queue spillback (`24% -> 0%`).
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ryoku&show_icons=true&locale=en&layout=compact" alt="ryoku" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ryoku&show_icons=true&locale=en" alt="ryoku" /></p>
+#### Competitive Programming
+- **Codeforces:** [CoderChronicle](https://codeforces.com/profile/CoderChronicle) — Candidate Master (2002)
+- **CodeChef:** [its_subham](https://www.codechef.com/users/its_subham) — 4-Star (1872)
+- **700+** algorithmic problems solved across Codeforces, LeetCode, and CodeChef.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ryoku&" alt="ryoku" /></p>
+---
 
+#### Tech Stack
+- **Languages:** C++, TypeScript, Python, Java, JavaScript, SQL
+- **Backend & Systems:** Node.js, Express.js, FastAPI, WebSockets, BullMQ, Kafka, REST APIs
+- **Databases & AI:** PostgreSQL, pgvector, Redis, MongoDB, RAG Pipelines, LLM APIs
+- **Frontend & Tools:** React.js, HTML5 Canvas, Docker, Linux, Git/GitHub
+
+---
+
+#### Connect
+[LinkedIn](https://www.linkedin.com/in/ryoku) · [Email](mailto:aggarwalsubham41@gmail.com)
